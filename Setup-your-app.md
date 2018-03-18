@@ -23,8 +23,8 @@ Again, if you don't have a Facebook page yet, <a href="https://www.facebook.com/
 <br>
 Select `Messenger > Settings` under your products section on the left. Scroll down until you see the 'Token Generation' panel. Select your page from the drop-down menu and wait for your token to appear.
 <br>
-**This token is your 'page_access_token', which you need to place in your config file: `FamePHP/api/Config.php`**
-<br>
+**This token is your 'page_access_token', which you need to place in your config file, which is by default located at: `FamePHP/api/Config.php`**
+<br><br>
 <img src="https://i.imgur.com/M2p5U7S.png" alt="token generation">
 
 ## Webhook setup
@@ -37,10 +37,18 @@ For example: `https://myawesomenonexistingwebsite/famephp/index.php`
 Read <a href="">Deploying a local development environment</a> if your bot is still in development. 
 
 ### Verify token
-This is a string Facebook will echo back to your webhook when communicating with it for the first time. You can choose whatever you want, but I recommended to use something complicated.
+This is a string Facebook will echo back to your webhook when communicating with it for the first time. You can choose whatever you want, but I recommended to use something complicated. 
+<br>
+**Place this string in your config file, under the name 'verification_token'.**
 
 ### Subscription Fields
 These fields are like the 'permissions' of your app. A basic app should have at least: `messages, message_deliveries, messaging_postbacks, messaging_optins` selected. See <a href="https://developers.facebook.com/docs/messenger-platform/reference/webhook-events/" target="_blank">Facebook's documentation</a> for more info.
 <br><br>
 <img src="https://i.imgur.com/EhFZ5vo.png" alt="webhook setup">
 <br><br>
+
+## Subscribe your app to a page
+Facebook needs to know you want to use your page as a messenger bot.
+Still under the 'Webhooks' panel (`Products > messenger > settings`), a new option should've appeared after you've successfully setup tour webhook. Just select your page from the dropdown menu and click 'subscribe'.
+<br><br>
+<img src="https://i.imgur.com/oaHG441.png" alt="subscribe app to page">
