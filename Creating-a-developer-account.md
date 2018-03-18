@@ -1,4 +1,4 @@
-Before you can start creating your app, we need to have a Facebook developer account.
+Before you can start creating your app, you need to have a Facebook developer account.
 <br>
 Head over to <a href="https://developers.facebook.com/" target="_blank">https://developers.facebook.com/</a> and click on "get started" at the top right.
 <br><br>
