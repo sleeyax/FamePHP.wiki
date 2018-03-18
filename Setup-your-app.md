@@ -34,7 +34,7 @@ This has to be a link to your webhook (`index.php` by default) on your webserver
 <br>
 For example: `https://myawesomenonexistingwebsite/famephp/index.php`
 <br>
-Read <a href="">Deploying a local development environment</a> if your bot is still in development. 
+Read <a href="https://github.com/sleeyax/FamePHP/wiki/Deploying-a-local-development-environment">Deploying a local development environment</a> if your bot is still in development. 
 
 ### Verify token
 This is a string Facebook will echo back to your webhook when communicating with it for the first time. You can choose whatever you want, but I recommended to use something complicated. 
