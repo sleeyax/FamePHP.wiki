@@ -49,6 +49,39 @@ These fields are like the 'permissions' of your app. A basic app should have at 
 
 ## Subscribe your app to a page
 Facebook needs to know you want to use your page as a messenger bot.
-Still under the 'Webhooks' panel (`Products > messenger > settings`), a new option should've appeared after you've successfully setup tour webhook. Just select your page from the dropdown menu and click 'subscribe'.
+Still under the 'Webhooks' panel (`Products > messenger > settings`), a new option should've appeared. Just select your page from the dropdown menu and click 'subscribe'.
 <br><br>
 <img src="https://i.imgur.com/oaHG441.png" alt="subscribe app to page">
+
+## Final step
+Finally, everything should be setup. The last thing left to do is to test your bot. Just create a simple application and send a message to your page. If the bot responds, you're done. If not, you might want to review the steps above or <a href="https://developers.facebook.com/docs/messenger-platform/getting-started/app-setup" target="_blank">read Facebook's setup steps</a>.
+<br>
+<br>
+For example, with this code in `index.php`:
+```php
+<?php
+// Load required components
+require_once 'core/Bootstrap.php';
+use Famephp\core\User;
+use Famephp\core\Message;
+
+// Specify modules we want to use
+require_once ROOTDIR . 'core/attachments/Text.php';
+use Famephp\core\attachments\Text;
+
+// Read message & Send response
+$user = new User();
+$message = new Message($user->GetInfo(true)['id']);
+
+if ($user->GetMessageText() == "test")
+{
+    $message->Send(
+        new Text('Congratulations! This bot has been setup correctly :D')
+    );
+}
+?>
+```
+...the bot should be able to respond:
+<br>
+<br>
+<img src="https://i.imgur.com/R7pLfsg.png" alt="bot response">
