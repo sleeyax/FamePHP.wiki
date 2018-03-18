@@ -1,3 +1,7 @@
 **Wiki**
-
 * [Home](https://github.com/sleeyax/FamePHP/wiki/Home)
+
+**Getting started**
+* [Create a developer account](https://github.com/sleeyax/FamePHP/wiki/Creating-a-developer-account)
+* [Deploy a local development environment](https://github.com/sleeyax/FamePHP/wiki/Deploying-a-local-development-environment)
+* [App setup](https://github.com/sleeyax/FamePHP/wiki/Setup-your-app)
