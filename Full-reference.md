@@ -1,0 +1,1 @@
+For a full code reference, visit this project's <a href="https://sleeyax.github.io/FamePHP">github page</a>
