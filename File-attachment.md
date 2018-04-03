@@ -47,4 +47,4 @@ You tried saving an asset to a database which does not exist OR there is no conn
 
 ## Links
 [Code reference: File object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.File.html)<br>
-[Image attachment page: upload file w/o sending it to user](https://github.com/sleeyax/FamePHP/wiki/Image-attachment/)
+[File attachment page: upload file w/o sending it to user](https://github.com/sleeyax/FamePHP/wiki/File-attachment/)
