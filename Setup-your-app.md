@@ -85,3 +85,7 @@ if ($user->GetMessageText() == "test")
 <br>
 <br>
 <img src="https://i.imgur.com/R7pLfsg.png" alt="bot response">
+
+## Re-setup
+When you shut down your computer and come back to play with your bot again, luckily you don't need to do all the steps above again. Just click on `Webhooks` under the `products` section within your app's development page. From there click `Edit subscription`. Now just re-enter your callback URL and verify token (verification_token) and you should be good to go.
+![re-setup](https://i.imgur.com/CTz4a4w.png)
