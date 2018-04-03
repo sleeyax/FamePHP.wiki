@@ -19,4 +19,4 @@ $message->Send(
     new Image("https://i.imgur.com/CuVQGg3.jpg")
 );
 ```
-Get it? Get started by clicking on one of the links on the right :)
+Got it? Reading trough the examples on the right (from top to bottom) will help you with understanding this framework's logic. If you're looking for a code overview, click the link to the code reference under `documentation`. Or, if you're superman, just download the source code and figure everything out on your own.
