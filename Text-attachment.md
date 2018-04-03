@@ -53,4 +53,4 @@ if ($user->GetMessageText() == "hey")
 ![message 2](https://i.imgur.com/z12dVDG.png)
 
 ## Links
-[Code reference: Audio object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Audio.html)
+[Code reference: Text object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Text.html)
