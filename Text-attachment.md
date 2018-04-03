@@ -29,9 +29,9 @@ Next you have to define the components you wish to use. You want to utilize the 
 
 Then you create a `user` object and a `message` object. Each `message` needs to have a link to a fbuserid to know where to send a message to. So you can use `user`'s `GetInfo()` method to handle that.
 
-By using `user`'s `GetMessageText()` method you can get a message which has been send by a user to the bot. 
+By using `user`'s `GetMessageText()` method you can catch user messages (which are sent to your bot)
 
-Sending a message is easy: just call the `send()` method and give it a `Text `object which contains your text message.
+Sending a reply message is easy: just call the `send()` method and give it a `Text `object which contains your text message.
 
 That's it!
 
