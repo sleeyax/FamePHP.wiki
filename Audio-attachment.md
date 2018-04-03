@@ -28,8 +28,5 @@ Result: <br>
 `$response data doesn't contain an attachment_id!` <br>
 This means you didn't specify a proper mimetype OR the link to your (local) file is incorrect.
 
-`Error!: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it.`<br>
-You tried saving an asset to a database which does not exist OR there is no connection to that database. When this error occurs, FamePHP will most of the time still be able to send your message, although it won't be saved to your database for later use.
-
 ## Links
 [Code reference: Text object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Text.html)
