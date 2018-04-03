@@ -29,4 +29,5 @@ Result: <br>
 This means you didn't specify a proper mimetype OR the link to your (local) file is incorrect.
 
 ## Links
-[Code reference: Text object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Text.html)
+[Code reference: Text object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Text.html)<br>
+[File attachment page: learn to upload a file once and use it again w/o having to re-upload it again](https://github.com/sleeyax/FamePHP/wiki/File-attachment)
