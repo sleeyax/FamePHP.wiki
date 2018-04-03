@@ -32,3 +32,6 @@ if ($user->GetMessageText() == "get image")
 ```
 This is what your user will see: <br>
 ![user point of view](https://i.imgur.com/LGQmjEu.png)
+
+## Links
+[Code reference: Image object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Image.html)
