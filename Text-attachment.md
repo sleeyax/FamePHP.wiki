@@ -49,5 +49,5 @@ if ($user->GetMessageText() == "hey")
     );
 }
 ```
-**Note**: notice this time I excluded the file references and namespaces. Go copy them from example 1 if you need them!
+**Note**: notice this time I excluded the file references and namespaces. Go copy them from example 1 if you need them!<br>
 ![message 2](https://i.imgur.com/z12dVDG.png)
