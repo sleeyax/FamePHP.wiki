@@ -1,4 +1,5 @@
 # Video object
+This is the final example for attachments. The basics should've been covered in [previous sections](https://github.com/sleeyax/FamePHP/wiki/Text-attachment).
 ## Example
 ```php
 // Load required components
@@ -21,3 +22,9 @@ if ($user->GetMessageText() == "video")
     $message->IsTyping('off');
 }
 ```
+There are a few new methods used in this example:<br>
+`MarkSeen()` - mark a message as 'seen'<br>
+`IsTyping()` - toggle 'is typing a message' animation (on or off)<br>
+
+Here's how it looks (sorry for the black boxes on the sides): <br>
+![video attachment example](https://i.imgur.com/i0o70Lr.gif)
