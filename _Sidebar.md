@@ -13,3 +13,4 @@
 **Attachments**
 * [Text](https://github.com/sleeyax/FamePHP/wiki/Text-attachment)
 * [Audio](https://github.com/sleeyax/FamePHP/wiki/Audio-attachment)
+* [Useful links](https://github.com/sleeyax/FamePHP/wiki/Attachments-links)
