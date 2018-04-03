@@ -46,4 +46,5 @@ Make sure the file exists AND it's not empty.
 You tried saving an asset to a database which does not exist OR there is no connection to that database. When this error occurs, FamePHP will still send your message to its recipient, although it won't be saved to your database for later use.
 
 ## Links
-[Code reference: File object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.File.html)
+[Code reference: File object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.File.html)<br>
+[Image attachment page: upload file w/o sending it to user](https://github.com/sleeyax/FamePHP/wiki/Image-attachment/)
