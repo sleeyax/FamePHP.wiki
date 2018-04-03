@@ -51,3 +51,6 @@ if ($user->GetMessageText() == "hey")
 ```
 **Note**: notice this time I excluded the file references and namespaces. Go copy them from example 1 if you need them!<br>
 ![message 2](https://i.imgur.com/z12dVDG.png)
+
+## Links
+[Code reference: Audio object](https://sleeyax.github.io/FamePHP/classes/Famephp.core.attachments.Audio.html)
