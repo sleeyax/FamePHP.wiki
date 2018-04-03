@@ -10,6 +10,5 @@
 * [Code reference](https://github.com/sleeyax/FamePHP/wiki/Full-reference)
 
 ## Examples
-**list templates**
-* todo
-* todo
+**Attachments**
+* [Text](https://github.com/sleeyax/FamePHP/wiki/Text-attachment)
