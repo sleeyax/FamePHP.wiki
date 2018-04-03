@@ -33,6 +33,11 @@ if ($user->GetMessageText() == "get file")
 As you can see in the screenshot below, the attachment_id got added to your database:
 ![database](https://i.imgur.com/Na7T9hG.png)
 
+And the user is able to retrieve the files:<br>
+![file message](https://i.imgur.com/EmxPb7m.png)
+
+If you want to learn how you can upload a file without also sending it to the user, read more about that at the [images section](https://github.com/sleeyax/FamePHP/wiki/Image-attachment/)
+
 ## Debugging errors
 `(#100) Upload attachment failure` <br>
 Make sure the file exists AND it's not empty.
