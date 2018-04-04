@@ -37,7 +37,7 @@ There are a few new things here. Before your bot actually shows the quick reply 
 
 ![quick reply choices](https://i.imgur.com/ZnPSb2r.png)
 
-The TextQuickReplyButton of this example consists of a title, payload and (optional) image URL. The meaning of this 'payload' will become clear with this piece of code:
+The TextQuickReplyButton consists of a title, payload and (optional) image URL. The meaning of this 'payload' will become clear with this piece of code:
 ```php
 if ($user->GetMessagePayload() == "btn-blue") {
     $message->Send(new Text("Blue is my favorite color too! :P"));
