@@ -12,8 +12,9 @@
 
 ## Examples
 **Attachments**
-* [Text](https://github.com/sleeyax/FamePHP/wiki/Text-attachment)
 * [Audio](https://github.com/sleeyax/FamePHP/wiki/Audio-attachment)
 * [File](https://github.com/sleeyax/FamePHP/wiki/File-attachment)
 * [Image](https://github.com/sleeyax/FamePHP/wiki/Image-attachment)
+* [Text](https://github.com/sleeyax/FamePHP/wiki/Text-attachment)
+* [Video](https://github.com/sleeyax/FamePHP/wiki/Video-attachment)
 * [Useful links](https://github.com/sleeyax/FamePHP/wiki/Attachments-links)
