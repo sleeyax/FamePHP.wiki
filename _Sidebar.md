@@ -8,6 +8,7 @@
 
 ## Documentation
 * [Code reference](https://github.com/sleeyax/FamePHP/wiki/Full-reference)
+* [Moving webhook to different folder](https://github.com/sleeyax/FamePHP/wiki/Move-webhook-to-different-folder)
 
 ## Examples
 **Attachments**
