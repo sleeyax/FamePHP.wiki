@@ -1,5 +1,5 @@
 # Quick replies
-Quick replies are basically buttons with a little more markup. They are mostly used for quick a quick response to a question.
+Quick replies are basically buttons with a little more markup. They are mostly used for quick responses to a question.
 
 ## Example
 ```php
