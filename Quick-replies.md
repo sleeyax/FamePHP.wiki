@@ -1,13 +1,14 @@
 # Quick replies
 Quick replies are basically buttons with a little more markup. They are mostly used for quick responses to a question.
 
-## Example
+## TextQuickReplyButton
 ```php
 // Load required components
 require_once 'core/Bootstrap.php';
 require_once ROOTDIR . 'core/visuals/QuickReply.php';
 require_once ROOTDIR . 'core/buttons/quickReplies/TextQuickReplyButton.php';
 require_once ROOTDIR . 'core/buttons/ButtonList.php';
+require_once ROOTDIR . 'core/attachments/Text.php';
 use Famephp\core;
 use Famephp\core\buttons\ButtonList;
 use Famephp\core\buttons\QuickReplies\TextQuickReplyButton;
@@ -46,3 +47,26 @@ if ($user->GetMessagePayload() == "btn-blue") {
 Still don't know what's going on? When the user clicks on a quick reply button, a custom payload message will be sent back. You can catch this payload with `GetMessagePayload()` to verify which button has been pressed.
 ![quick reply buttons payload clicked](https://i.imgur.com/maVZKlo.png)<br>
 When the user chooses red, there won't be a reply (in this example).
+
+## LocationQuickReplyButton
+Note that `LocationQuickReplyButton()` doesn't require any parameters.
+```php
+if ($user->GetMessageText() == "quickreply")
+{
+   $message->Send(
+       new QuickReply(new Text("Send me your location: "),
+           new ButtonList(
+               new LocationQuickReplyButton()
+           )
+       )
+   );
+}
+```
+![location quick reply button](https://i.imgur.com/WDKmbRc.png)<br>
+Use `GetMessagePayload()` from previous section to obtain longitude and latitude values:<br>
+![location json result ](https://i.imgur.com/z7Dzrl2.png)<br>
+
+## EmailQuickReplyButton, PhoneQuickReplyButton
+Same concept as with `LocationQuickReplyButton`: the object accepts no parameters and values are returned as `payload`.<br>
+`EmailQuickReplyButton` - let a user send his/her email address to your bot. <br>
+`PhoneQuickReplyButton` - guess what? this lets your user send his/her phone number to your bot. <br>
