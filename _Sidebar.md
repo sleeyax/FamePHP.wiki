@@ -20,4 +20,4 @@
 * [Useful links](https://github.com/sleeyax/FamePHP/wiki/Attachments-links)
 
 **Quick Replies**
-* [Text](https://github.com/sleeyax/FamePHP/wiki/TextQuickReplyButton)
+* [Quick Replies](https://github.com/sleeyax/FamePHP/wiki/Quick-replies)
