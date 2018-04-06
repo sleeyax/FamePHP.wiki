@@ -21,3 +21,6 @@
 
 **Quick Replies**
 * [Quick Replies](https://github.com/sleeyax/FamePHP/wiki/Quick-replies)
+
+## Templates
+* [Generic](https://github.com/sleeyax/FamePHP/wiki/Generic-template)
