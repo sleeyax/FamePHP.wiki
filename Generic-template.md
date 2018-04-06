@@ -121,6 +121,11 @@ These buttons can be any type of `Button` objects. So, allowing users to share y
 ...
 ```
 At this point you don't even need to add anything else: Facebook will add sharing functionality to your content:
-![template share button](https://i.imgur.com/utYSV4S.png) <br>
-When your user clicks on the 'Share' button, a pop-up will show:
+When your user clicks on the 'Share' button, a pop-up will show: <br>
 ![template share button onclick](https://i.imgur.com/fd0J2tp.png)
+<br>
+
+## Config
+
+## Links
+[Code reference: generic templates](https://sleeyax.github.io/FamePHP/classes/Famephp.core.templates.GenericTemplate.html)
