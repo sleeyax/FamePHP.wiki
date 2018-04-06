@@ -125,7 +125,25 @@ When your user clicks on the 'Share' button, a pop-up will show: <br>
 ![template share button onclick](https://i.imgur.com/fd0J2tp.png)
 <br>
 
-## Config
+## Configuration options
+Normally, templates as a whole can be shared on messenger. This behavior can be altered. There are 2 specific 'settings' for Generic Templates: <br>
+`sharable `- whether or not the template is sharable (default = true) by a long press event <br>
+`image_aspect_ratio`  - image aspect ratio. Must be 'horizontal' (default) or 'square'.
+
+### Example
+Let's say you want to hide the share button. It's just as easy as adding a second parameter to your object:
+```php
+...
+new GenericTemplate(
+    [...],
+    [
+        'sharable' => false
+    ]
+)
+...
+```
+This time, when someone longpresses your template, the 'share' button will be hidden. <br>
+**Note**: URLs (using URLButtons) and other external parts of your template are still sharable.
 
 ## Links
 [Code reference: generic templates](https://sleeyax.github.io/FamePHP/classes/Famephp.core.templates.GenericTemplate.html)
