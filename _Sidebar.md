@@ -26,3 +26,4 @@
 * [Generic](https://github.com/sleeyax/FamePHP/wiki/Generic-template)
 * [Button](https://github.com/sleeyax/FamePHP/wiki/Button-template)
 * [List](https://github.com/sleeyax/FamePHP/wiki/List-template)
+* [Media](https://github.com/sleeyax/FamePHP/wiki/Media-template)
