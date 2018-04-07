@@ -22,6 +22,6 @@
 **Quick Replies**
 * [Quick Replies](https://github.com/sleeyax/FamePHP/wiki/Quick-replies)
 
-## Templates
+**Templates**
 * [Generic](https://github.com/sleeyax/FamePHP/wiki/Generic-template)
 * [Button](https://github.com/sleeyax/FamePHP/wiki/Button-template)
