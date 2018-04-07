@@ -23,7 +23,8 @@
 * [Quick Replies](https://github.com/sleeyax/FamePHP/wiki/Quick-replies)
 
 **Templates**
-* [Generic](https://github.com/sleeyax/FamePHP/wiki/Generic-template)
 * [Button](https://github.com/sleeyax/FamePHP/wiki/Button-template)
+* [Generic](https://github.com/sleeyax/FamePHP/wiki/Generic-template)
 * [List](https://github.com/sleeyax/FamePHP/wiki/List-template)
 * [Media](https://github.com/sleeyax/FamePHP/wiki/Media-template)
+* [OpenGraph](https://github.com/sleeyax/FamePHP/wiki/Opengraph-template)
