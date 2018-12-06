@@ -1,4 +1,4 @@
-## Wiki
+# Wiki
 * [Home](https://github.com/sleeyax/FamePHP/wiki/Home)
 
 ## Getting started
@@ -10,7 +10,8 @@
 * [Code reference](https://github.com/sleeyax/FamePHP/wiki/Full-reference)
 * [Move webhook to different folder](https://github.com/sleeyax/FamePHP/wiki/Move-webhook-to-different-folder)
 
-## Examples
+### V2
+### V1 (deprecated)
 **Attachments**
 * [Audio](https://github.com/sleeyax/FamePHP/wiki/Audio-attachment)
 * [File](https://github.com/sleeyax/FamePHP/wiki/File-attachment)
